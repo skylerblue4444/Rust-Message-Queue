@@ -1,0 +1,1 @@
+fn main() {\n    println!("Starting Rust-Message-Queue service...");\n}\n
